@@ -1,6 +1,6 @@
 # Hey, I’m Ayo
 
-I’m Ayodeji Adigun, a software developer, photographer and filmmaker in Toronto. I build full-stack applications and spend most of my time on the backend. I’m especially interested in software architecture, reliability and applied AI.
+I’m Ayodeji Adigun, a software developer, photographer and filmmaker. I build full-stack applications and spend most of my time on the backend. I’m especially interested in software architecture, reliability and applied AI.
 
 Lately I’ve been exploring distributed systems, computer vision and signal processing. I’m learning Rust, too.
 
@@ -9,7 +9,7 @@ Lately I’ve been exploring distributed systems, computer vision and signal pro
 ## Selected work
 
 - **[Counterturn](https://github.com/validayo/counterturn)** · I replay simulated outages, change how often a booking service retries and check the predictions against independent PostgreSQL runs.
-- **[Shoot For Arts](https://shootforarts.com/contact/book)** · The software I built to manage scheduling, invoices, payments and galleries for my photography business.
+- **[Shoot For Arts](https://validayo.github.io/shoot-for-arts/)** · I built the platform that runs my photography business, from scheduling shoots to preserving signed contracts and reconciling payments.
 - **[Blackhurst Digital Tour](https://welcometoblackhurst.ca/tour)** · I worked with Blackhurst Cultural Centre to build an interactive map and publishing tools for a walking tour of Toronto’s Black history in English and French.
 - **[Suits & Struggles](https://suits.shootforarts.com/)** · A 3D exhibition where moving through a scene reveals the photograph I took there.
 
