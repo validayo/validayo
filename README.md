@@ -10,7 +10,7 @@ Lately I’ve been exploring distributed systems, computer vision and signal pro
 
 - **[Counterturn](https://github.com/validayo/counterturn)** · I replay simulated outages, change how often a booking service retries and check the predictions against independent PostgreSQL runs.
 - **[Shoot For Arts](https://shootforarts.com/contact/book)** · The software I built to manage scheduling, invoices, payments and galleries for my photography business.
-- **[Blackhurst Digital Tour](https://welcometoblackhurst.ca/tour)** · A walking tour of Toronto’s Black history in English and French, with maps, audio and publishing tools.
+- **[Blackhurst Digital Tour](https://welcometoblackhurst.ca/tour)** · I worked with Blackhurst Cultural Centre to build an interactive map and publishing tools for a walking tour of Toronto’s Black history in English and French.
 - **[Suits & Struggles](https://suits.shootforarts.com/)** · A 3D exhibition where moving through a scene reveals the photograph I took there.
 
 ## Tools I’ve worked with
