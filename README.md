@@ -4,7 +4,7 @@ I’m Ayodeji Adigun, a software developer, photographer and filmmaker in Toront
 
 Lately I’ve been exploring distributed systems, computer vision and signal processing. I’m learning Rust, too.
 
-[LinkedIn](https://www.linkedin.com/in/ayodeji-adigun/) · [Photography](https://shootforarts.com/) · [Film and interactive work](https://suits.shootforarts.com/)
+[Portfolio](https://validayo.github.io/) · [LinkedIn](https://www.linkedin.com/in/ayodeji-adigun/) · [Photography](https://shootforarts.com/) · [Film and interactive work](https://suits.shootforarts.com/)
 
 ## Selected work
 
