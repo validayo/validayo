@@ -6,6 +6,8 @@ I like working on problems I can see from both sides. As a photographer, I need 
 
 I’m also exploring Rust, distributed systems, computer vision and signal processing.
 
+Janae McLean and I [studied teaching practices and academic outcomes among Black students](https://validayo.github.io/#research). I was invited to present our findings at the College Board Canada Forum 2024.
+
 [Portfolio](https://validayo.github.io/) · [LinkedIn](https://www.linkedin.com/in/ayodeji-adigun/) · [Photography](https://shootforarts.com/) · [Film and interactive work](https://suits.shootforarts.com/)
 
 ## Selected work
