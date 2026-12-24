@@ -1,21 +1,21 @@
 # Hey, I’m Ayo
 
-I’m Ayodeji Adigun, a software developer, photographer and filmmaker. I build full-stack applications and I’m especially interested in backend reliability, applied AI and creative technology.
+I'm a software engineering student who builds full-stack applications, with a particular interest in backend systems and applied AI. Outside of coding, I run a photography business and work on creative projects involving photography, film and technology.
 
-I like working on problems I can see from both sides. As a photographer, I need to know a client’s deposit was recorded. As a developer, I need to know it was recorded only once.
-
-I’m also exploring Rust, distributed systems, computer vision and signal processing.
-
-Janae McLean and I [studied teaching practices and academic outcomes among Black students](https://validayo.github.io/#research). I was invited to present our findings at the College Board Canada Forum 2024.
+I'm currently exploring distributed systems, Rust and computer vision.
 
 [Portfolio](https://validayo.github.io/) · [LinkedIn](https://www.linkedin.com/in/ayodeji-adigun/) · [Photography](https://shootforarts.com/) · [Film and interactive work](https://suits.shootforarts.com/)
 
 ## Selected work
 
-- **[Counterturn](https://github.com/validayo/counterturn)** · I built a simulator to replay booking and inventory failures. All 48 complete comparisons with PostgreSQL met my timing tolerance, yet 23 differed on bookings or refunds. [Watch the demo](https://validayo.github.io/counterturn/watch/#demo).
+- **[Counterturn](https://github.com/validayo/counterturn)** · I built a simulator to compare recovery strategies for booking and inventory failures. In 48 controlled PostgreSQL comparisons, all met the timing tolerance, but 23 produced different booking or refund outcomes. [Watch the demo](https://validayo.github.io/counterturn/watch/#demo).
 - **[Shoot For Arts](https://validayo.github.io/shoot-for-arts/)** · I built and deployed the software I use to run my photography business, from reviewing AI-drafted contracts and invoices to reconciling Stripe payments.
 - **[Blackhurst Digital Tour](https://welcometoblackhurst.ca/tour)** · I built the interactive map and publishing tools for a bilingual tour that lets people explore 30 sites in Toronto’s Black history from anywhere.
 - **[Suits & Struggles](https://suits.shootforarts.com/)** · I turned my photographs and short film about Black masculinity and brotherhood into an interactive 3D exhibition with React Three Fiber.
+
+## Research
+
+I co-authored [research on teaching practices and academic outcomes among Black students](https://validayo.github.io/#research). I was invited to present our findings at the College Board Canada Forum 2024.
 
 ## Tools I’ve worked with
 
